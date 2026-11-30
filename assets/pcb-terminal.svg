@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" role="img" aria-labelledby="title">
-<title id="title">PCB Design and Embedded Hardware</title>
-<rect x="1" y="1" width="918" height="268" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-<path d="M2 46H918" stroke="#30363d"/>
-<circle cx="24" cy="24" r="5" fill="#ff7b72"/><circle cx="42" cy="24" r="5" fill="#e3b341"/><circle cx="60" cy="24" r="5" fill="#56d364"/>
-<g fill="none" stroke="#398b72" stroke-width="3"><rect x="38" y="70" width="228" height="169" rx="13" fill="#102722"/><path d="M59 110h40l22 24h22m-84 20h84m-84 52h40l22-27h22m61-45h18l15-24h10m-43 44h43m-43 25h18l15 27h10m-75-88V90m0 103v27"/><rect x="143" y="118" width="61" height="76" rx="5" fill="#0d1117"/></g>
-<g font-family="Consolas,monospace"><text x="83" y="29" fill="#8b949e" font-size="14">wuocnam / hardware</text><text x="304" y="102" fill="#e3b341" font-size="17">$ cat hardware.txt</text><text x="304" y="148" fill="#f0f6fc" font-size="39" font-weight="700">PCB Design</text><text x="304" y="186" fill="#79c0ff" font-size="29">and Embedded Hardware</text><text x="304" y="224" fill="#a5d6a7" font-size="19">Altium Designer / VS Code / LTspice / Proteus</text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="490" viewBox="0 0 920 490" role="img" aria-labelledby="title desc">
+<title id="title">wuocnam — Tools and Skills</title><desc id="desc">Computer Engineering, circuit design and PCB layout. Altium Designer, VS Code, LTspice, Proteus.</desc>
+<rect width="920" height="490" rx="12" fill="#161b22"/>
+<g font-family="Consolas,DejaVu Sans Mono,monospace" font-size="15" fill="#8b949e">
+<text x="36" y="64" fill="#79c0ff">         .----------------.</text>
+<text x="36" y="86">    -----|                |-----</text><text x="36" y="108">    -----|                |-----</text><text x="36" y="130">    -----|                |-----</text><text x="36" y="152">    -----|    HARDWARE    |-----</text><text x="36" y="174">    -----|                |-----</text><text x="36" y="196">    -----|     wuocnam    |-----</text><text x="36" y="218">    -----|                |-----</text><text x="36" y="240">    -----|                |-----</text><text x="36" y="262" fill="#79c0ff">         '----------------'</text>
+<text x="73" y="330" fill="#e3b341">SCHEMATIC → PCB → PROTOTYPE</text>
+<text x="73" y="359">Circuit design / PCB layout</text><text x="73" y="381">Simulation / Embedded hardware</text>
+</g>
+<g font-family="Consolas,DejaVu Sans Mono,monospace" font-size="15">
+<text x="420" y="43" fill="#c9d1d9">wuocnam@hardware</text><text x="420" y="63" fill="#484f58">--------------------------------------------------</text>
+<text x="420" y="91" fill="#e3b341">Focus</text><text x="564" y="91" fill="#a5d6ff">Computer Engineering</text>
+<text x="420" y="115" fill="#e3b341">Interests</text><text x="564" y="115" fill="#a5d6ff">Circuits, PCB, Embedded Systems</text>
+<text x="420" y="163" fill="#c9d1d9">Tools</text><text x="420" y="183" fill="#484f58">--------------------------------------------------</text>
+<text x="420" y="209" fill="#e3b341">PCB Design</text><text x="564" y="209" fill="#a5d6ff">Altium Designer</text>
+<text x="420" y="233" fill="#e3b341">Editor</text><text x="564" y="233" fill="#a5d6ff">VS Code</text>
+<text x="420" y="257" fill="#e3b341">Simulation</text><text x="564" y="257" fill="#a5d6ff">LTspice, Proteus</text>
+<text x="420" y="305" fill="#c9d1d9">Skills / Practice</text><text x="420" y="325" fill="#484f58">--------------------------------------------------</text>
+<text x="420" y="351" fill="#a5d6ff">Schematic capture and PCB layout</text><text x="420" y="375" fill="#a5d6ff">Analog circuits and signal conditioning</text><text x="420" y="399" fill="#a5d6ff">Circuit simulation and prototyping</text><text x="420" y="423" fill="#a5d6ff">Embedded hardware and firmware</text>
+<text x="420" y="467" fill="#8b949e">github.com/wuocnam</text>
+</g></svg>
