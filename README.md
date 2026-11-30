@@ -1,4 +1,4 @@
-<p><img width="100%" src="assets/close-up-macro-shot-of-printed-circuit-board-with-computer-motherboard-component-microchip-neural-network-photo.jpg" alt="Printed Circuit Board Macro Banner"></p>
+<p><img width="100%" src="assets/1-du-lich-la-mot-trong-bon-tru-cot-kinh-te-cua-tinh-ba-ria-vung-tau-867.jpg" alt="Panoramic view of Vũng Tàu"></p>
 
 # 📊 GitHub Metrics
 
