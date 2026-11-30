@@ -1,4 +1,4 @@
-<p><img width="100%" src="assets/banner.jpg" alt="Printed Circuit Board Macro Banner"></p>
+<p><img width="100%" src="assets/close-up-macro-shot-of-printed-circuit-board-with-computer-motherboard-component-microchip-neural-network-photo.jpg" alt="Printed Circuit Board Macro Banner"></p>
 
 # 📊 GitHub Metrics
 
