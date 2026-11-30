@@ -2,7 +2,7 @@
 
 # 📊 GitHub Metrics
 
-<a href="https://github.com/wuocnam#js-contribution-activity-description"><img width="100%" src="assets/github-metrics-wuocnam.svg" alt="GitHub activity, community, repositories and languages for Nguyễn Quốc Nam"></a>
+<a href="https://github.com/wuocnam#js-contribution-activity-description"><img width="100%" src="https://github.com/wuocnam/wuocnam/raw/refs/heads/main/assets/github-metrics-wuocnam.svg" alt="GitHub activity, community, repositories and languages for Nguyễn Quốc Nam"></a>
 
 ## Skills & Tools
 
