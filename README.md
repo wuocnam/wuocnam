@@ -10,4 +10,11 @@
 
 ### 📊 GitHub Metrics
 
-<p align="center"><a href="https://github.com/wuocnam#js-contribution-activity-description"><img width="60%" src="assets/github-metrics-wuocnam.svg" alt="GitHub activity, community, repositories and languages for Nguyễn Quốc Nam"></a></p>
+<table>
+  <tr>
+    <td valign="top" width="25%"><img width="100%" src="assets/metrics-activity.svg" alt="Activity"></td>
+    <td valign="top" width="25%"><img width="100%" src="assets/metrics-community.svg" alt="Community"></td>
+    <td valign="top" width="25%"><img width="100%" src="assets/metrics-repositories.svg" alt="Repositories"></td>
+    <td valign="top" width="25%"><img width="100%" src="assets/metrics-languages.svg" alt="Languages"></td>
+  </tr>
+</table>
