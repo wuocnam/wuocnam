@@ -11,45 +11,12 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Activity SVG
+      - name: Generate GitHub Metrics SVG
         uses: lowlighter/metrics@latest
         with:
-          filename: assets/metrics-activity.svg
+          filename: assets/github-metrics-wuocnam.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: wuocnam
           template: classic
-          base: ""
+          base: header, activity, community, repositories, languages
           config_timezone: Asia/Ho_Chi_Minh
-          plugin_activity: yes
-
-      - name: Community SVG
-        uses: lowlighter/metrics@latest
-        with:
-          filename: assets/metrics-community.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: wuocnam
-          template: classic
-          base: ""
-          config_timezone: Asia/Ho_Chi_Minh
-          plugin_community: yes
-
-      - name: Repositories SVG
-        uses: lowlighter/metrics@latest
-        with:
-          filename: assets/metrics-repositories.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: wuocnam
-          template: classic
-          base: repositories
-          config_timezone: Asia/Ho_Chi_Minh
-
-      - name: Languages SVG
-        uses: lowlighter/metrics@latest
-        with:
-          filename: assets/metrics-languages.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: wuocnam
-          template: classic
-          base: ""
-          config_timezone: Asia/Ho_Chi_Minh
-          plugin_languages: yes
