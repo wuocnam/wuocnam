@@ -18,6 +18,8 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           user: wuocnam
           template: classic
-          base: header, activity, community, repositories, languages
+          base: header, activity, community, repositories
           config_timezone: Asia/Ho_Chi_Minh
           config_display: large
+          plugin_languages: yes
+          plugin_languages_limit: 8
