@@ -20,3 +20,4 @@ jobs:
           template: classic
           base: header, activity, community, repositories, languages
           config_timezone: Asia/Ho_Chi_Minh
+          config_display: large
