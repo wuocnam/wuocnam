@@ -1,8 +1,8 @@
-![Close-up of an assembled PCB](assets/workbench-cover.svg)
+<p><img width="100%" src="https://upload.wikimedia.org/wikipedia/commons/1/13/Vung_Tau_mount_Nho_panorama.jpg" alt="Panoramic view of Vũng Tàu from Núi Nhỏ"></p>
 
 # 📊 GitHub Metrics
 
-![Nguyễn Quốc Nam, @wuocnam. Profile snapshot: 28 contributions in the previous 12 months, 3 followers, 11 following, 2 public repositories, and 71 starred repositories.](assets/profile-metrics.svg)
+<a href="https://github.com/wuocnam#js-contribution-activity-description"><img width="100%" src="assets/github-metrics-wuocnam.svg" alt="GitHub activity, community, repositories and languages for Nguyễn Quốc Nam"></a>
 
 ## Skills & Tools
 
@@ -11,3 +11,5 @@
 **Tools** · Altium Designer, VS Code, LTspice, and Proteus.
 
 [LinkedIn](https://www.linkedin.com/in/nguy%E1%BB%85n-qu%E1%BB%91c-nam-b98b12310/)
+
+<sub>Cover photo by <a href="https://commons.wikimedia.org/wiki/File:Vung_Tau_mount_Nho_panorama.jpg">Pieceofmetalwork</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub>
