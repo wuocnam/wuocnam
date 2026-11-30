@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/pcb-terminal.svg?v=2" alt="wuocnam — Computer Engineering, tools and skills. Altium Designer, VS Code, LTspice, Proteus." width="920">
+  <img src="assets/skills-terminal.svg" alt="wuocnam — Computer Engineering, tools and skills. Altium Designer, VS Code, LTspice, Proteus." width="920">
 </p>
 
 <p align="center">
