@@ -1,4 +1,4 @@
-<p><img width="100%" src="https://upload.wikimedia.org/wikipedia/commons/1/13/Vung_Tau_mount_Nho_panorama.jpg" alt="Panoramic view of Vũng Tàu from Núi Nhỏ"></p>
+<p><img width="100%" src="assets/banner.jpg" alt="Printed Circuit Board Macro Banner"></p>
 
 # 📊 GitHub Metrics
 
@@ -11,5 +11,3 @@
 **Tools** · Altium Designer, VS Code, LTspice, and Proteus.
 
 [LinkedIn](https://www.linkedin.com/in/nguy%E1%BB%85n-qu%E1%BB%91c-nam-b98b12310/)
-
-<sub>Cover photo by <a href="https://commons.wikimedia.org/wiki/File:Vung_Tau_mount_Nho_panorama.jpg">Pieceofmetalwork</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub>
