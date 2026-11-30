@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="278" viewBox="0 0 1152 278">
+<title>GitHub Metrics for Nguyễn Quốc Nam</title>
+<style>
+text{font-family:system-ui,sans-serif;fill:#57606a}
+.name,.group{fill:#0969da}.name{font-weight:700}
+line{stroke:#d0d7de}
+@media(prefers-color-scheme:dark){text{fill:#9198a1}.name,.group{fill:#58a6ff}line{stroke:#30363d}}
+</style>
+<text x="12" y="32" font-size="30" class="name">Nguyễn Quốc Nam</text>
+<text x="12" y="62" font-size="18">@wuocnam · Ho Chi Minh City, Vietnam</text>
+<line x1="12" y1="84" x2="1140" y2="84"/>
+<g font-size="22">
+<text x="12" y="121" class="group">◷  Activity</text>
+<text x="12" y="159">28 contributions</text><text x="12" y="191" font-size="18">In the previous 12 months</text>
+<text x="398" y="121" class="group">♧  Community</text>
+<text x="398" y="159">3 followers</text><text x="398" y="191">11 following</text>
+<text x="792" y="121" class="group">▤  Repositories</text>
+<text x="792" y="159">2 public repositories</text><text x="792" y="191">71 starred repositories</text>
+</g>
+<text x="12" y="250" font-size="16">Profile snapshot · 30 November 2026</text>
+</svg>
